@@ -1,0 +1,17 @@
+[package]
+name = "fruit-manager"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4.13.0"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+thiserror = "1.0"
+dotenvy = "0.15"
+log = "0.4"
+env_logger = "0.10"
+
+# SQLx configurado para SQLite e runtime Tokio
+sqlx = { version = "0.8.6", features = ["runtime-tokio-rustls", "sqlite", "macros"] }
+tokio = { version = "1.50.0", features = ["macros", "rt-multi-thread"] }

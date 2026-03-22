@@ -1,0 +1,5 @@
+/target
+*.agent.md
+*.db
+*.db-shm
+*.db-wal
